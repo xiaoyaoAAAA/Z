@@ -48,11 +48,13 @@
 {"key":"大奶子资源","name": "大奶子资源","api": "https://apidanaizi.com/api.php/provide/vod/","playUrl": "", "search":1,"group": "影视","isActive":true,"ext": "","categories": "","type": 1,"id":58},
 
 	{
-			"key": "采集聚合成人",
-			"name": "采集聚合成人.py｜🔞[采集成人]",
-			"type": 3,
-			"api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/采集聚合成人.py"
-		},
+   "key": "dddCMS",
+   "name": "👭豆豆资源👭",
+   "type": 1,
+   "api": "https://api.douapi.cc/api.php/provide/vod/",
+   "changeable": 1
+  },
+
 	{
       "key": "大地采集",
       "name": "大地av｜🔞[采集成人]",
