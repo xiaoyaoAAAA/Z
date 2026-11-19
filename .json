@@ -19,7 +19,7 @@
 	{
       "name": "清风3",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/rrzt/tvbox_collect/refs/heads/main/FGBLH/xxx%E8%A7%86%E9%A2%91%E8%B5%84%E6%BA%90.txt",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/dushuboy/tvbox-live/refs/heads/main/hlive.txt",
       "timeout": 10,
       "playerType": 2
     }
@@ -47,13 +47,36 @@
 
 {"key":"大奶子资源","name": "大奶子资源","api": "https://apidanaizi.com/api.php/provide/vod/","playUrl": "", "search":1,"group": "影视","isActive":true,"ext": "","categories": "","type": 1,"id":58},
 
-	{
-   "key": "dddCMS",
-   "name": "👭豆豆资源👭",
-   "type": 1,
-   "api": "https://api.douapi.cc/api.php/provide/vod/",
-   "changeable": 1
-  },
+	 {
+      "key": "51短剧",
+      "name": "🔞51短剧",
+      "type": 3,
+      "api": "./a/51短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+	    {
+      "key": "禁果短剧",
+      "name": "🔞禁果短剧",
+      "type": 3,
+      "api": "./a/禁果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+	    {
+      "key": "ch黄果短剧",
+      "name": "🔞黄果短剧",
+      "type": 3,
+      "api": "./a/ch黄果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
 
 	{
       "key": "大地采集",
