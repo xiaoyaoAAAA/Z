@@ -48,36 +48,87 @@
 {"key":"大奶子资源","name": "大奶子资源","api": "https://apidanaizi.com/api.php/provide/vod/","playUrl": "", "search":1,"group": "影视","isActive":true,"ext": "","categories": "","type": 1,"id":58},
 
 	 {
-      "key": "51短剧",
-      "name": "🔞51短剧",
+      "key": "8x8x_spider",
+      "name": "🔞8x8x",
       "type": 3,
-      "api": "./a/51短剧.py",
+      "api": "./a/8x8x_spider.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1
     },
-	    {
-      "key": "禁果短剧",
-      "name": "🔞禁果短剧",
+	  	    {
+      "key": "萝莉岛",
+      "name": "🔞萝莉岛",
       "type": 3,
-      "api": "./a/禁果.py",
+      "api": "./a/萝莉岛.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1
     },
-	    {
-      "key": "ch黄果短剧",
-      "name": "🔞黄果短剧",
+{
+        "key": "csp_Live2Vod_2",
+        "name": "📺｜网络电视",
+        "type": 3,
+        "api": "./lib/直播vod.js",
+        "jar": "./jar/candymuj.jar",
+        "searchable": 0,
+        "quickSearch": 0,
+        "filterable": 0,
+        "ext":"./lib/直播.json"
+    },   
+        {
+      "key": "fwd_jinguoduanju",
+      "name": "🔞｜禁果AI短剧",
       "type": 3,
-      "api": "./a/ch黄果短剧.py",
+      "api": "./js/fwd_rex.js",
+      "ext": {
+        "url": "./js/JingGuo_TuT.js"
+      },
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "logo": "https://fwd.uou.qzz.io/icon.png"
     },
-
+        {
+      "key": "fwd_huangju",
+      "name": "🔞｜红果AI黄剧",
+      "type": 3,
+      "api": "./js/fwd_rex.js",
+      "ext": {
+        "url": "./js/Huangju_TuT.js"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "logo": "https://fwd.uou.qzz.io/icon.png"
+    },
+       {
+      "key": "fwd_mitao",
+      "name": "🔞｜蜜桃视频",
+      "type": 3,
+      "api": "./js/fwd_rex.js",
+      "ext": {
+        "url": "./js/Mitao_TuT.js"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "logo": "https://fwd.uou.qzz.io/icon.png"
+    },
 	{
       "key": "大地采集",
       "name": "大地av｜🔞[采集成人]",
