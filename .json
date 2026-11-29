@@ -1,6 +1,7 @@
 {
-"spider":"https://oss4liview.moji.com/thd_file/2026/04/09/66c49607560d8487a4ca1d387d7311af.jpg;md5;596fe0f8b20d34e041cb3727b64ec13e",
+"spider":"./a/spider.jar",
 "wallpaper":"https://深色壁纸.xxooo.cf/",
+"logo": "https://s1.aigei.com/prevfiles/68f66953f939418b93cb63dd604cf560.gif?e=2051020800&token=P7S2Xpzfz11vAkASLTkfHN7Fw-oOZBecqeJaxypL:zQuZVbKvUMUYt39j8bSGJnsj__k=",	
  "lives": [
     {
       "name": "清风1",
@@ -197,6 +198,16 @@
       "name": "Json轮询",
       "type": 2,
       "url": "Sequence"
+    },
+	{
+      "name": "解析1",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
+      "name": "解析2",
+      "type": 0,
+      "url": "https://t2.qlplayer.cyou/player/analysis.php?v="
     },
     {
       "name": "飞捷",
