@@ -130,6 +130,20 @@
       "logo": "https://fwd.uou.qzz.io/icon.png"
     },
 	{
+   "key": "py_huangdou",
+   "name": "黄豆短剧[py]",
+   "type": 3,
+   "api": "https://g.3344550.xyz/https:/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/js/ss/huangdou.py",
+   "ext": ""
+  },
+{
+   "key": "py_rolizxwnoble",
+   "name": "乱伦仓库[py]",
+   "type": 3,
+   "api": "https://g.3344550.xyz/https:/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/js/ss/rolizxwnoble.py",
+   "ext": ""
+  },
+	{
       "key": "大地采集",
       "name": "大地av｜🔞[采集成人]",
       "type": 0,
