@@ -19,7 +19,7 @@
 	{
       "name": "清风3",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/dushuboy/tvbox-live/refs/heads/main/hlive.txt",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/sirT2626/tvbox-config/refs/heads/main/lives/all.m3u",
       "timeout": 10,
       "playerType": 2
     }
