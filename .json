@@ -46,8 +46,14 @@
 	
 
 {"key":"大奶子资源","name": "大奶子资源","api": "https://apidanaizi.com/api.php/provide/vod/","playUrl": "", "search":1,"group": "影视","isActive":true,"ext": "","categories": "","type": 1,"id":58},
-
-	 {
+{
+      "key": "嘿嘿场",
+      "name": "[151ms|https://clun.top/fun.json] 嘿嘿 | 采集",
+      "type": 1,
+      "api": "https://api.heiapi.cc/api.php/provide/vod/"
+    },
+	
+	{
       "key": "8x8x_spider",
       "name": "🔞8x8x",
       "type": 3,
